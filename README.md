@@ -1,4 +1,4 @@
-# Inve# Invexa – Inventory Management System
+# Invexa – Inventory Management System
 
 Invexa is a Java Spring Boot backend application designed to simplify inventory management through RESTful APIs. It provides functionality for managing products and categories, maintaining database relationships, validating input data, and handling exceptions.
 
