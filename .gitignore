@@ -34,3 +34,14 @@ build/
 
 .env
 application-local.properties
+
+# Environment and secrets
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
